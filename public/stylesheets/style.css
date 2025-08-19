@@ -1,0 +1,151 @@
+/* General page layout *//* General layout */
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css?family=Lobster|Cabin:400,700");
+
+/* ===== Global Body Styling ===== */
+body {
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  color: #1e1e1e;
+  margin-top: 130px;
+  background: linear-gradient(135deg, #60a3d7 0%, #e0f7fa 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition: background 0.6s ease-in-out;
+}
+
+/* Smooth fade-in for page load */
+body {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===== Navbar Styling ===== */
+.navbar {
+  background: rgba(255, 213, 215, 0.9) !important;
+  font-family: 'Courier New', monospace;
+  font-size: 1.3rem;
+  padding: 1rem 1.5rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  transition: all 0.4s ease;
+}
+
+/* Navbar hover effect */
+.navbar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Brand Logo */
+.navbar-brand {
+  font-weight: bold;
+  font-family: "Lobster", cursive;
+  font-size: 2.2rem;
+  color: #ff5733 !important;
+  transition: color 0.4s ease, transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #1a1a1a !important;
+  transform: scale(1.1);
+}
+
+/* Navbar Links */
+.navbar .nav-link {
+  color: #e5590d;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Animated underline on hover */
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #e5590d;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+.navbar .nav-link:hover {
+  color: #111;
+}
+
+/* ===== Content Area ===== */
+.container {
+  animation: slideUp 0.7s ease-in-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== Footer Styling ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  color: #333;
+  font-size: 0.9rem;
+  border-radius: 2rem;
+  border-top: 2px solid rgba(0, 0, 0, 0.1);
+  background: rgba(244, 183, 85, 0.5);
+  backdrop-filter: blur(6px);
+  animation: fadeIn 1.5s ease-in-out;
+  
+}
+footer {
+  position: fixed;
+  bottom: 80px;
+  left: 0;
+  width: 100%;
+}
+
+/* Footer hover glow */
+footer:hover {
+  color: rgb(2, 49, 107);
+  text-shadow: 0 0 30px rgba(2, 49, 107, 0.5);
+}
+.btn-glass {
+  backdrop-filter: blur(6px);
+  border-radius: 50px;
+  background-color: rgb(211, 109, 58);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: #1b140e;
+  margin: 0.1rem;
+  font-size: small;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-glass:hover {
+  background: rgba(233, 223, 223, 0.3);
+  transform: translateY(-2px);
+  border-color: orange;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  color: #1b140e;
+}

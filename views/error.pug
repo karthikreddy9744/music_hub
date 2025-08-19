@@ -1,0 +1,9 @@
+extends layout
+
+block content
+    .container
+      h1 Error
+      if error && error.status
+        h2= error.status + ' - ' + error.message
+      else
+        h2= 'An unexpected error occurred'

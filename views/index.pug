@@ -1,0 +1,10 @@
+extends layout
+include includes/sharedHTMLfiles
+
+block content
+  #banner.page-header
+    .row
+      .col-lg-6
+        h1= pageHeader.title
+        small #{pageHeader.strapline}
+        p Welcome to Music Hub!

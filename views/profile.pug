@@ -1,0 +1,30 @@
+extends layout
+
+block content
+  #banner.page-header
+    h1= pageHeader.title
+    small &nbsp; User details and upcoming events
+
+  .user-profile.container.mt-4
+    .card.shadow-sm
+      .card-body
+        h2.card-title Name: #{user.name}
+        p.card-text 
+          strong Email: 
+          |  #{user.email}
+
+    if user.events.length
+      .accordion.mt-4#eventsAccordion
+        .accordion-item
+          h2.accordion-header
+            button.accordion-button.collapsed(type="button", data-bs-toggle="collapse", data-bs-target="#upcomingEvents")
+              | Upcoming Events
+          #upcomingEvents.accordion-collapse.collapse(data-bs-parent="#eventsAccordion")
+            .accordion-body
+              ul.list-group
+                each event in user.events
+                  li.list-group-item
+                    strong #{event.name}
+                    |  – #{event.date}, #{event.location}
+    else
+      .alert.alert-info.mt-4 No upcoming events.
